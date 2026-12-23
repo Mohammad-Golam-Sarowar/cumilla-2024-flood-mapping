@@ -121,7 +121,7 @@ The `maps/` directory contains exported visual outputs from the Google Earth Eng
 
 ### 4. Upazila-level Spatial Distribution Map
 
-![Upazila-level Spatial Distribution Map](maps/cumilla_upazila_flood_change_map.png)
+![Upazila-level Spatial Distribution Map](maps/Cumilla_upazila_flood_change_map.png)
 
 These outputs provide a visual comparison of satellite observations and the administrative distribution of detected changes.
 
