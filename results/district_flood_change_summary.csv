@@ -1,0 +1,11 @@
+Metric,Value,Unit
+District_Boundary_Area,3095.406660042014,sq_km
+Pre_Flood_Sentinel1_Images,14,count
+Flood_Period_Sentinel1_Images,11,count
+Preliminary_Flood_Change_Area_1_5dB,202.72762823907902,sq_km
+Threshold_1_0dB,223.41704004622065,sq_km
+Threshold_1_5dB,202.72762823907902,sq_km
+Threshold_2_0dB,185.69684720125545,sq_km
+Upazila_Count,17,count
+City_Corporation_Count,1,count
+City_Corporation_Flood_Change_Area,1.5264627352124691,sq_km
