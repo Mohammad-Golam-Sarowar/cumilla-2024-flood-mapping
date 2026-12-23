@@ -129,7 +129,9 @@ These outputs provide a visual comparison of satellite observations and the admi
 
 A technical report documents the project background, study area, data sources, processing methodology, preliminary findings, administrative analysis, limitations, and references.
 
-**[View the Complete Technical Report (PDF)](report/Cumilla_2024_Flood_Mapping_Technical_Report.pdf)**
+[![Technical Report Cover](report/Cumilla_2024_Flood_Mapping_Report_Cover.png)](report/Cumilla_2024_Flood_Mapping_Technical_Report.pdf)
+
+*Click the cover image to view the complete technical report (PDF).*
 
 ## 9. Repository Structure
 
